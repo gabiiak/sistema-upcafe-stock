@@ -1,4 +1,8 @@
-# Sistema de Stock
+# Sistema de gestion UpCafe
+
+
+
+# Sistema de Stock - Legacy
 CRUD simple hecho en PHP + MySQL para gestionar productos.
 
 ## Funcionalidades
